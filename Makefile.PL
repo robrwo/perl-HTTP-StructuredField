@@ -32,6 +32,7 @@ WriteMakefile(
         'MIME::Base64' => 0,
         'JSON'         => '0',
         'B'            => 0,
+        'Config'       => 0,
     },
 
     XS     => { 'libsfparse.xs' => 'libsfparse.c' },

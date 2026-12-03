@@ -1,5 +1,8 @@
 Revision history for HTTP-libsfparse:
 
+  [Tests]
+  - Added test that Math::Int64 is used on 32-bit systems.
+
   [Toolchain]
   - Updated the metadata to refer to the correct issue tracker.
 
