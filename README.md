@@ -36,6 +36,8 @@ This is an object-oriented wrapper around [HTTP::libsfparse](https://metacpan.or
 This module lists the following modules as runtime dependencies:
 
 - [Exporter](https://metacpan.org/pod/Exporter) version 5.57 or later
+- [Hash::Ordered](https://metacpan.org/pod/Hash%3A%3AOrdered) version 0.009 or later
+- [Math::Int64](https://metacpan.org/pod/Math%3A%3AInt64)
 - [Ref::Util](https://metacpan.org/pod/Ref%3A%3AUtil)
 - [Sub::Util](https://metacpan.org/pod/Sub%3A%3AUtil)
 - [XSLoader](https://metacpan.org/pod/XSLoader)
@@ -44,7 +46,7 @@ This module lists the following modules as runtime dependencies:
 - [strict](https://metacpan.org/pod/strict)
 - [warnings](https://metacpan.org/pod/warnings)
 
-See the `cpanfile` file for the full list of prerequisites.
+See the `META.json` file for the full list of prerequisites.
 
 # INSTALLATION
 
@@ -106,4 +108,10 @@ The MIT (X11) License
 ```
 
 The bundled copy of libsfparse is Copyright (c) 2023 Tatsuhiro Tsujikawa and other sfparse contributors.
+It is distributed under the MIT license; see `src/LICENSE.sfparse`.
 It is included unmodified.
+
+This includes code from [Math::Int64](https://metacpan.org/pod/Math%3A%3AInt64), Copyright (c) 2007-2024 by
+Salvador Fandiño and Dave Rolsky. It is distributed under the
+the same terms as the Perl 5 programming language system itself;
+see `LICENSE.Math-Int64`.
