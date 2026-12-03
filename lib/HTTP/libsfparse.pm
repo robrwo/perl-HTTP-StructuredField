@@ -210,6 +210,8 @@ HTTP::libsfparse - parse RFC 9651 HTTP Structured Fields using libsfparse
 
 =head1 EXPORTS
 
+Nothing is exported by default
+
 =head2 parse_item
 
     my $item = parse_item($string);
