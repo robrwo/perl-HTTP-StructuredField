@@ -24,7 +24,11 @@ WriteMakefile(
         'Math::Int64'   => '0',
         'Ref::Util'     => '0.200',
         'Sub::Util'     => '1.40',
-        'XSLoader' => '0',
+        'XSLoader'      => '0',
+        'experimental'  => 0,
+        'perl'          => 'v5.20.0',
+        'strict'        => 0,
+        'warnings'      => 0,
     },
     TEST_REQUIRES => {
         'Test2::V0'    => '0',
