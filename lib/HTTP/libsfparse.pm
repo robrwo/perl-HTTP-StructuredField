@@ -315,4 +315,9 @@ Tatsuhiro Tsujikawa and other sfparse contributors.
 It is distributed under the MIT license; see F<src/LICENSE.sfparse>.
 It is included unmodified.
 
+This includes code from L<Math::Int64>, Copyright (c) 2007-2024 by
+Salvador Fandiño and Dave Rolsky. It is distributed under the
+the same terms as the Perl 5 programming language system itself;
+see F<LICENSE.Math-Int64>.
+
 =cut
