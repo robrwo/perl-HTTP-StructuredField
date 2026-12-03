@@ -89,6 +89,21 @@ subtest '15 digit integer' => sub {
 
 };
 
+subtest '15 digit decimal' => sub {
+
+    my $text = ( '9' x 12 ) . '.999';
+
+    ok my $item = parse_item($text), 'parsed item';
+
+    is $item->[SFP_TYPE], SFPARSE_TYPE_DECIMAL, 'decimal';
+
+    my $value = $item->[SFP_VALUE];
+    my $flags = B::svref_2object( \$value )->FLAGS;
+    ok $flags & B::SVp_NOK(), 'SVp_NOK';
+    is $value, $text += 0, 'float (internal)';
+
+};
+
 
 # A field value that is an item holds exactly one item.
 
