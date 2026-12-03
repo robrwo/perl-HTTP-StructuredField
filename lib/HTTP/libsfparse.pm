@@ -208,10 +208,6 @@ Note that most web servers will default to much lower limits, usually 8KiB.
 
 HTTP::libsfparse - parse RFC 9651 HTTP Structured Fields using libsfparse
 
-=head1 VERSION
-
-version v0.0.1
-
 =head1 EXPORTS
 
 =head2 parse_item
@@ -238,10 +234,6 @@ pairs in field order. An empty field value yields an empty array reference.
 As with parameters, keys are not deduplicated, so a field value that repeats
 one reports it twice; see L</Parameters> for why, and for the one-liner that
 collapses them the way RFC 9651 says to.
-
-=head1 before:EXPORTS
-
-Nothing is exported by default
 
 =head1 KNOWN ISSUES
 

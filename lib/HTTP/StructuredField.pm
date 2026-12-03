@@ -100,10 +100,6 @@ __END__
 
 HTTP::StructuredField - parse RFC 9651 HTTP Structured Fields
 
-=head1 VERSION
-
-version v0.0.1
-
 =head1 SYNOPSIS
 
     use HTTP::StructuredField;
