@@ -1,5 +1,8 @@
 Revision history for HTTP-libsfparse:
 
+  [Documentation]
+  - Fixed license metadata.
+
 v0.0.6    2026-12-03 13:18:59+00:00 Europe/London
   [Tests]
   - Added test that Math::Int64 is used on 32-bit systems.

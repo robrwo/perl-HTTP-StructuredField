@@ -12,7 +12,7 @@ WriteMakefile(
     VERSION_FROM     => 'lib/HTTP/libsfparse.pm',
     ABSTRACT_FROM    => 'lib/HTTP/libsfparse.pm',
     AUTHOR           => 'Robert Rothenberg <perl@rhizomnic.com>',
-    LICENSE          => 'perl_5',
+    LICENSE          => 'mit',
     MIN_PERL_VERSION => '5.020',
 
     CONFIGURE_REQUIRES => {
