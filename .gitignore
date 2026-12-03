@@ -1,3 +1,4 @@
+*.bak
 .build/
 HTTP-libsfparse-*.sigstore.json
 HTTP-libsfparse-*.tar.gz

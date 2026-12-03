@@ -1,5 +1,8 @@
 Revision history for HTTP-libsfparse:
 
+  [Bug Fixes]
+  - Fixed MANIFEST, which may have excluded some tests and LICENSE files.
+
   [Documentation]
   - Fixed license metadata.
 
