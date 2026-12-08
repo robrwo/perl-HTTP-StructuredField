@@ -5,7 +5,6 @@ use warnings;
 
 use Hash::Ordered;
 use HTTP::libsfparse qw( :index );
-use Ref::Util qw( is_plain_arrayref );
 use Sub::Util ();
 
 use experimental qw( postderef signatures );
