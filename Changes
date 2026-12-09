@@ -1,5 +1,8 @@
 Revision history for HTTP-libsfparse:
 
+  [Enhancements]
+  - Added the serialize method for serializing items.
+
   [Bug Fixes]
   - Removed unused import.
 

@@ -3,8 +3,11 @@ package HTTP::StructuredField;
 use v5.20;
 use warnings;
 
+use B ();
+use Carp ();
 use Hash::Ordered;
 use HTTP::libsfparse qw( :index );
+use MIME::Base64 ();
 use Sub::Util ();
 
 use experimental qw( postderef signatures );
@@ -85,6 +88,65 @@ sub type($self) {
 
     }
 
+}
+
+sub serialize($self) {
+
+    my $type   =  $self->type_name;
+    my $method = $self->can( "_serialize_${type}" )
+        or Carp::croak "cannot serialize a ${type}";
+
+    # Note: RFC 8941 does not specify how to serialize display strings (dispstring).
+
+    my $string = $self->$method;
+
+    if ($self->has_params) {
+        my @params = $self->_serialize_hash( $self->params );
+        return join(";", $string, @params);
+    }
+
+    return $string;
+}
+
+sub _serialize_hash( $self, $hash ) {
+
+    my @res;
+
+    for my $key ( $hash->keys ) {
+        my $item = $hash->get($key);
+        push @res, $key . "=" . $item->serialize;
+    }
+
+    return @res;
+}
+
+sub _serialize_inner_list($self) {
+    return "(" . join(" ", map { $_->serialize } $self->value->@* ) . ")";
+}
+
+sub _serialize_integer($self) {
+    return $self->value;
+}
+
+sub _serialize_decimal($self) {
+    return $self->value;
+}
+
+sub _serialize_string($self) {
+    # Note: this assumes the string contains only ASCII 0x20-0x7e
+    return B::perlstring( $self->value );
+}
+
+sub _serialize_token($self) {
+    return $self->value;
+}
+
+sub _serialize_byteseq($self) {
+    return ":" . MIME::Base64::encode( $self->value, "" ) . ":";
+}
+
+sub _serialize_boolean($self) {
+    return "?" . ( $self->value ? "1" : "0" );
 }
 
 1;
@@ -208,6 +270,11 @@ Returns true if the value is a token.
 
 Tokens are short textual words that begin with an alphabetic character or "*", followed by zero to many token characters, which are the same as those allowed by the L<HTTP "token"|https://www.rfc-editor.org/info/rfc9110/#section-5.6.2> plus the ":" and "/" characters.
 
+=head2 serialize
+
+This returns a canonical serialization of an item.
+
+Note that display strings are unsupported, as per the RFC.
 
 =head1 SOURCE
 
