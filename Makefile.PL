@@ -62,6 +62,11 @@ WriteMakefile(
         },
         x_contributors => ['Paul Johnson <paul@pjcj.net>'],
         prereqs => {
+            build => {
+                recommends => {
+                    'ExtUtils::MakeMaker' => 7.22,
+                }
+            },
             test => {
                 recommends => {
                     'Test::LeakTrace' => 0,
