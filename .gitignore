@@ -2,6 +2,7 @@
 .build/
 HTTP-libsfparse-*.sigstore.json
 HTTP-libsfparse-*.tar.gz
+HTTP-libsfparse-*.tar
 HTTP-libsfparse-*/
 HTTP-StructuredField-*.sigstore.json
 HTTP-StructuredField-*.tar.gz
