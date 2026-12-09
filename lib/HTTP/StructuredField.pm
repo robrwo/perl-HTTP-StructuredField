@@ -68,7 +68,7 @@ sub type($self) {
 
     for my $name (@HTTP::libsfparse::TYPES) {
 
-        no strict 'refs';
+        no strict 'refs'; ## no critic (ProhibitNoStrict)
 
         my $fn   = "HTTP::libsfparse::${name}";
         my $code = $fn->();
