@@ -70,6 +70,8 @@ subtest "dict" => sub {
 
     ok my $dict = HTTP::StructuredField->parse_dictionary('u=5, i');
 
+    isa_ok $dict, 'Hash::Ordered';
+
     ok my $u = $dict->get("u");
     ok $u->is_integer;
     is $u->type_name, "integer";
@@ -84,6 +86,8 @@ subtest "dict" => sub {
 subtest "list" => sub {
 
     ok my $list = HTTP::StructuredField->parse_list('this/that,"other",%"a%00f1o"');
+
+    is ref($list), 'ARRAY';
 
     ok $list->[0]->is_token;
     ok $list->[1]->is_string;

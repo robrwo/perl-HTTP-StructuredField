@@ -5,6 +5,9 @@ Revision history for HTTP-libsfparse:
 
   - Increased minimum version of Math::Int 64 for Windows builds.
 
+  [Tests]
+  - Updated tests to check the return type for parse_dictionary and parse_list.
+
 v0.0.8    2026-12-08 21:42:33+00:00 Europe/London
   [Bug Fixes]
   - Fixed a memory leak when processing utf8 input.
