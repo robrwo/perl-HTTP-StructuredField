@@ -21,7 +21,7 @@ WriteMakefile(
     PREREQ_PM => {
         'Exporter' => '5.57',
         'Hash::Ordered' => '0.009',
-        'Math::Int64'   => '0',
+        'Math::Int64'   => '0.52',
         'Sub::Util'     => '1.40',
         'XSLoader'      => '0',
         'experimental'  => 0,
