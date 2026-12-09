@@ -19,7 +19,6 @@ WriteMakefile(
         'ExtUtils::MakeMaker' => '6.64',
     },
     PREREQ_PM => {
-        'B'             => 0,
         'Carp'          => 0,
         'Exporter'      => '5.57',
         'Hash::Ordered' => '0.009',

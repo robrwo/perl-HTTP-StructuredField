@@ -3,7 +3,6 @@ package HTTP::StructuredField;
 use v5.20;
 use warnings;
 
-use B ();
 use Carp ();
 use Hash::Ordered;
 use HTTP::libsfparse qw( :index );
@@ -162,7 +161,7 @@ sub _serialize_decimal($self) {
 
 sub _serialize_string($self) {
     # Note: this assumes the string contains only ASCII 0x20-0x7e
-    return B::perlstring( $self->value );
+    return sprintf('"%s"', $self->value =~ s/(["\\])/\\$1/gr );
 }
 
 sub _serialize_token($self) {
