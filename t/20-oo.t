@@ -107,7 +107,7 @@ subtest "inner list (without dispstring)" => sub {
 
 subtest "dict" => sub {
 
-    ok my $dict = HTTP::StructuredField->parse_dictionary('u=5, i');
+    ok my $dict = HTTP::StructuredField->parse_dictionary('u=5,i;j=5;k=?0');
 
     isa_ok $dict, 'Hash::Ordered';
 
@@ -119,6 +119,31 @@ subtest "dict" => sub {
     ok my $i = $dict->get("i");
     ok $i->is_boolean;
     ok !!$i->value;
+
+    my $str = HTTP::StructuredField->serialize_dictionary($dict);
+    is $str, 'u=5, i;j=5;k=?0';
+
+};
+
+
+subtest "list (without dispstring)" => sub {
+
+    ok my $list = HTTP::StructuredField->parse_list('this/that,"other",  47, *;pct=0.34');
+
+    is ref($list), 'ARRAY';
+
+    ok $list->[0]->is_token;
+    ok $list->[1]->is_string;
+    ok $list->[2]->is_integer;
+    ok $list->[3]->is_token;
+
+    ok $list->[0]->value, 'this/that';
+    ok $list->[1]->value, '"other"';
+    ok $list->[2]->value, 47;
+    ok $list->[3]->value, '*';
+
+    my $str = HTTP::StructuredField->serialize_list($list);
+    is $str, 'this/that, "other", 47, *;pct=0.34';
 
 };
 

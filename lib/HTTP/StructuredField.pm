@@ -108,13 +108,41 @@ sub serialize($self) {
     return $string;
 }
 
+sub serialize_dictionary( $class, $dict ) {
+
+    $dict->isa("Hash::Ordered") or Carp::croak "dictionary must be a Hash::Ordered object";
+
+    my @res = $class->_serialize_hash($dict);
+    return join(", ", @res);
+
+}
+
+sub serialize_list( $class, $list ) {
+
+    ref($list) eq "ARRAY" or Carp::croak "dictionary must be an array reference of ${class} objects";
+
+    return join(", ", map { $_->serialize } $list->@* );
+}
+
 sub _serialize_hash( $self, $hash ) {
 
     my @res;
 
     for my $key ( $hash->keys ) {
         my $item = $hash->get($key);
-        push @res, $key . "=" . $item->serialize;
+        if ($item->is_boolean && $item->value) {
+            if ($item->has_params) {
+                my @params = $item->_serialize_hash( $item->params );
+                push @res, join(";", $key, @params);
+            }
+            else {
+                push @res, $key;
+            }
+
+        }
+        else {
+            push @res, $key . "=" . $item->serialize;
+        }
     }
 
     return @res;
@@ -275,6 +303,18 @@ Tokens are short textual words that begin with an alphabetic character or "*", f
 This returns a canonical serialization of an item.
 
 Note that display strings are unsupported, as per the RFC.
+
+=head2 serialize_dictionary
+
+    my $str = HTTP::StructuredField->serialize_dictionary($dict);
+
+This returns a canonical serialization of a dictionary.
+
+=head2 serialize_list
+
+    my $str = HTTP::StructuredField->serialize_list($dict);
+
+This returns a canonical serialization of a list.
 
 =head1 SOURCE
 
