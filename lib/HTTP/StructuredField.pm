@@ -266,6 +266,10 @@ Returns true if the value is a boolean.
 
 Returns true if the value is a byte sequence.
 
+=head2 is_date
+
+Returns true if the value is a date.
+
 =head2 is_decimal
 
 Returns true if the value is a decimal number.

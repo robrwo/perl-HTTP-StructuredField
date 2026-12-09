@@ -100,6 +100,16 @@ It uses a bundled copy of libsfparse, and not a version that may already be inst
 
 You may prefer to use L<HTTP::StructuredField> instead.
 
+=for Pod::Coverage SFP_TYPE
+
+=for Pod::Coverage SFP_VALUE
+
+=for Pod::Coverage SFP_PARAMS
+
+=for Pod::Coverage SFP_KEY
+
+=for Pod::Coverage SFP_ITEM
+
 =head2 Format of the Parsed Data
 
 Every parsed item is an array reference of three elements:
