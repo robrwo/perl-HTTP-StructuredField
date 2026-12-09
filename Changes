@@ -1,5 +1,8 @@
 Revision history for HTTP-libsfparse:
 
+  [Documentation]
+  - Fixed minor spelling issues.
+
   [Tests]
   - Fixed minimum Perl for the utf8-input-leak test.
 

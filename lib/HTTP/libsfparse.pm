@@ -47,6 +47,8 @@ __END__
 
 =encoding UTF-8
 
+=for stopwords deduplicated libsfparse sfparse KiB Fandiño Rolsky Tatsuhiro Tsujikawa
+
 =head1 NAME
 
 HTTP::libsfparse - parse RFC 9651 HTTP Structured Fields using libsfparse
@@ -93,7 +95,7 @@ HTTP::libsfparse - parse RFC 9651 HTTP Structured Fields using libsfparse
 
 This module is an XS binding to L<libsfparse|https://github.com/ngtcp2/sfparse>, the C parser for HTTP
 Structured Field Values (L<RFC 9651|https://www.rfc-editor.org/rfc/rfc9651>,
-which obsoletes RFC 8941) written for the ngtcp2 and nghttp3 QUIC/HTTP3
+which obsoletes RFC 8941) written for the C<ngtcp2> and C<nghttp3> QUIC/HTTP3
 stacks.
 
 It uses a bundled copy of libsfparse, and not a version that may already be installed on your system.
@@ -211,8 +213,8 @@ A string is accepted as long as it contains nothing above U+007E.
 Display strings (C<%"...">) are the one place where RFC 9651 carries real
 Unicode, and this module hands those back decoded, with the UTF-8 flag set.
 
-This module has a hard size limit of 32KiB for byte strings.
-Note that most web servers will default to much lower limits, usually 8KiB.
+This module has a hard size limit of 32K for byte strings.
+Note that most web servers will default to much lower limits, usually 8K.
 
 =head1 NAME
 

@@ -184,6 +184,8 @@ __END__
 
 =encoding UTF-8
 
+=for stopwords params
+
 =head1 NAME
 
 HTTP::StructuredField - parse RFC 9651 HTTP Structured Fields
