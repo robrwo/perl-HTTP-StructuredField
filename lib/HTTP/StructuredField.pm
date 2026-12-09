@@ -45,14 +45,14 @@ sub value($self) {
 
 sub params($self) {
     my $class = ref($self);
-    my $list = $self->[SFP_PARAMS];
+    my $list = $self->[SFP_PARAMS] or return undef;
     my $params = Hash::Ordered->new( map { $_->[SFP_KEY] => bless $_->[SFP_ITEM], $class; } $list->@* );
     return $params;
 }
 
 
 sub has_params($self) {
-    return ( $self->[SFP_PARAMS]->@* ) > 0;
+    return $self->[SFP_PARAMS] && ( $self->[SFP_PARAMS]->@* ) > 0;
 }
 
 

@@ -5,6 +5,8 @@ Revision history for HTTP-libsfparse:
 
   - Increased minimum version of Math::Int 64 for Windows builds.
 
+  - has_params and params will account for parameters being undefined for parameters.
+
   [Tests]
   - Updated tests to check the return type for parse_dictionary and parse_list.
 
