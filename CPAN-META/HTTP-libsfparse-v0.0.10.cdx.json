@@ -1,0 +1,258 @@
+{
+   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+   "bomFormat": "CycloneDX",
+   "dependencies": [
+      {
+         "dependsOn": [
+            "libsfparse",
+            "pkg:cpan/Math-Int64@0.57",
+            "pkg:cpan/Devel-PPPort@3.72"
+         ],
+         "ref": "pkg:cpan/HTTP-libsfparse@v0.0.10"
+      },
+      {
+         "dependsOn": [],
+         "ref": "libsfparse"
+      },
+      {
+         "dependsOn": [],
+         "ref": "pkg:cpan/Math-Int64@0.57"
+      },
+      {
+         "dependsOn": [],
+         "ref": "pkg:cpan/Devel-PPPort@3.72"
+      }
+   ],
+   "metadata": {
+      "component": {
+         "authors": [
+            {
+               "email": "perl@rhizomnic.com",
+               "name": "Robert Rothenberg"
+            }
+         ],
+         "bom-ref": "pkg:cpan/HTTP-libsfparse@v0.0.10",
+         "components": [
+            {
+               "bom-ref": "libsfparse",
+               "copyright": "Copyright (c) 2023 sfparse contributors",
+               "description": "RFC 9651 Structured Field Values parser",
+               "externalReferences": [
+                  {
+                     "type": "vcs",
+                     "url": "https://github.com/ngtcp2/sfparse"
+                  },
+                  {
+                     "type": "issue-tracker",
+                     "url": "https://github.com/ngtcp2/sfparse/issues"
+                  },
+                  {
+                     "type": "license",
+                     "url": "https://github.com/ngtcp2/sfparse/blob/main/COPYING"
+                  },
+                  {
+                     "type": "documentation",
+                     "url": "https://nghttp2.org/sfparse/"
+                  }
+               ],
+               "licenses": [
+                  {
+                     "license": {
+                        "id": "MIT"
+                     }
+                  }
+               ],
+               "name": "sfparse",
+               "type": "library",
+               "version": "v0.0.10"
+            },
+            {
+               "authors": [
+                  {
+                     "email": "sfandino@yahoo.com",
+                     "name": "Salvador Fandino"
+                  },
+                  {
+                     "email": "utarch@urth.org",
+                     "name": "Dave Rolsky"
+                  }
+               ],
+               "bom-ref": "pkg:cpan/Math-Int64@0.57",
+               "description": "Manipulate 64 bits integers in Perl",
+               "externalReferences": [
+                  {
+                     "type": "vcs",
+                     "url": "https://github.com/salva/p5-Math-Int64"
+                  },
+                  {
+                     "type": "issue-tracker",
+                     "url": "https://rt.cpan.org/Public/Dist/Display.html?Name=Math-Int64"
+                  },
+                  {
+                     "type": "issue-tracker",
+                     "url": "https://github.com/salva/p5-Math-Int64/issues"
+                  },
+                  {
+                     "type": "license",
+                     "url": "https://github.com/salva/p5-Math-Int64/blob/master/COPYING"
+                  },
+                  {
+                     "type": "release-notes",
+                     "url": "https://github.com/salva/p5-Math-Int64/blob/master/Changes"
+                  },
+                  {
+                     "type": "documentation",
+                     "url": "https://github.com/salva/p5-Math-Int64/blob/master/README.md"
+                  },
+                  {
+                     "type": "distribution",
+                     "url": "https://metacpan.org/dist/Math-Int64"
+                  },
+                  {
+                     "type": "documentation",
+                     "url": "https://metacpan.org/pod/Math::Int64"
+                  }
+               ],
+               "group": "CPAN",
+               "licenses": [
+                  {
+                     "license": {
+                        "id": "Artistic-1.0-Perl"
+                     }
+                  }
+               ],
+               "name": "Math-Int64",
+               "purl": "pkg:cpan/Math-Int64@0.57",
+               "type": "library",
+               "version": "0.57"
+            },
+            {
+               "bom-ref": "pkg:cpan/Devel-PPPort@3.72",
+               "description": "Perl/Pollution/Portability",
+               "externalReferences": [
+                  {
+                     "type": "vcs",
+                     "url": "https://github.com/Dual-Life/Devel-PPPort"
+                  },
+                  {
+                     "type": "issue-tracker",
+                     "url": "https://github.com/Dual-Life/Devel-PPPort/issues"
+                  },
+                  {
+                     "type": "documentation",
+                     "url": "https://metacpan.org/pod/Devel::PPPort"
+                  },
+                  {
+                     "type": "documentation",
+                     "url": "https://metacpan.org/pod/distribution/Devel-PPPort/parts/inc/ppphdoc"
+                  }
+               ],
+               "group": "CPAN",
+               "licenses": [
+                  {
+                     "license": {
+                        "id": "Artistic-1.0-Perl"
+                     }
+                  }
+               ],
+               "name": "Devel-PPPort",
+               "purl": "pkg:cpan/Devel-PPPort@3.72",
+               "type": "library"
+            }
+         ],
+         "copyright": "This software is Copyright (c) 2026 by Robert Rothenberg",
+         "description": "parse RFC 9651 HTTP Structured Fields using libsfparse",
+         "externalReferences": [
+            {
+               "type": "vcs",
+               "url": "https://github.com/robrwo/perl-HTTP-StructuredField"
+            },
+            {
+               "type": "issue-tracker",
+               "url": "https://github.com/robrwo/perl-HTTP-StructuredField/issues"
+            },
+            {
+               "type": "license",
+               "url": "https://github.com/robrwo/perl-HTTP-StructuredField/blob/main/LICENSE"
+            },
+            {
+               "type": "release-notes",
+               "url": "https://github.com/robrwo/perl-HTTP-StructuredField/blob/main/Changes"
+            },
+            {
+               "type": "distribution",
+               "url": "https://metacpan.org/dist/HTTP-libsfparse"
+            },
+            {
+               "type": "documentation",
+               "url": "https://metacpan.org/pod/HTTP::libsfparse"
+            },
+            {
+               "type": "documentation",
+               "url": "https://metacpan.org/pod/HTTP::StructuredField"
+            },
+            {
+               "type": "security-contact",
+               "url": "https://github.com/robrwo/perl-HTTP-StructuredField/security/advisories/new"
+            },
+            {
+               "type": "bom",
+               "url": "https://github.com/robrwo/perl-HTTP-StructuredField/blob/main/CPAN-META/HTTP-libsfparse-v0.0.10.cdx.json"
+            }
+         ],
+         "group": "CPAN",
+         "licenses": [
+            {
+               "license": {
+                  "id": "MIT"
+               }
+            }
+         ],
+         "name": "HTTP-libsfparse",
+         "purl": "pkg:cpan/HTTP-libsfparse@v0.0.10",
+         "type": "library"
+      },
+      "timestamp": "2026-12-15T16:18:07Z",
+      "tools": [
+         {
+            "externalReferences": [
+               {
+                  "type": "website",
+                  "url": "https://metacpan.org/pod/SBOM::CycloneDX"
+               },
+               {
+                  "type": "documentation",
+                  "url": "https://metacpan.org/dist/SBOM-CycloneDX"
+               },
+               {
+                  "type": "vcs",
+                  "url": "https://github.com/giterlizzi/perl-SBOM-CycloneDX"
+               },
+               {
+                  "type": "issue-tracker",
+                  "url": "https://github.com/giterlizzi/perl-SBOM-CycloneDX/issues"
+               },
+               {
+                  "type": "license",
+                  "url": "https://github.com/giterlizzi/perl-SBOM-CycloneDX/blob/main/LICENSE"
+               },
+               {
+                  "type": "release-notes",
+                  "url": "https://github.com/giterlizzi/perl-SBOM-CycloneDX/blob/main/Changes"
+               },
+               {
+                  "type": "distribution",
+                  "url": "https://metacpan.org/dist/SBOM-CycloneDX"
+               }
+            ],
+            "name": "SBOM-CycloneDX",
+            "vendor": "CPAN",
+            "version": "1.09"
+         }
+      ]
+   },
+   "serialNumber": "urn:uuid:9ec86109-99e7-4e4e-8489-3e99b5917507",
+   "specVersion": "1.7",
+   "version": 1
+}
+

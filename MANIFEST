@@ -1,4 +1,5 @@
 Changes
+CPAN-META/HTTP-libsfparse-v0.0.10.cdx.json
 lib/HTTP/libsfparse.pm
 lib/HTTP/StructuredField.pm
 libsfparse.xs
