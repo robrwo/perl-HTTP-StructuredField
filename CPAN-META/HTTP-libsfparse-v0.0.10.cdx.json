@@ -193,7 +193,7 @@
             },
             {
                "type": "security-contact",
-               "url": "https://github.com/robrwo/perl-HTTP-StructuredField/security/advisories/new"
+               "url": "https://github.com/robrwo/perl-HTTP-StructuredField/security/advisories"
             },
             {
                "type": "bom",

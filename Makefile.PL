@@ -59,6 +59,7 @@ WriteMakefile(
                 url  => 'git@github.com:robrwo/perl-HTTP-StructuredField.git',
                 web  => 'https://github.com/robrwo/perl-HTTP-StructuredField',
             },
+            "x_security_contact" => 'https://github.com/robrwo/perl-HTTP-StructuredField/security/advisories',
         },
         x_contributors => ['Paul Johnson <paul@pjcj.net>'],
         prereqs => {
